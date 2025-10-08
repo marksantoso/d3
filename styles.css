@@ -1,0 +1,205 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+}
+
+section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #444;
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.demo-box {
+    width: 100%;
+    height: 200px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+/* Explanation styles */
+.explanation {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #007bff;
+}
+
+.explanation p {
+    margin: 0 0 15px 0;
+    color: #444;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.pipeline-steps {
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 15px 15px 15px 40px;
+    margin: 15px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.pipeline-steps li {
+    margin: 8px 0;
+    color: #555;
+    position: relative;
+}
+
+.pipeline-steps li strong {
+    color: #333;
+    margin-right: 5px;
+}
+
+/* Code block styling with syntax highlighting */
+pre {
+    background-color: #282a36;
+    color: #f8f8f2;
+    padding: 20px;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin: 0;
+    position: relative;
+}
+
+code {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+pre code {
+    display: block;
+    white-space: pre;
+}
+
+/* Syntax highlighting */
+.comment {
+    color: #6272a4;
+    font-style: italic;
+}
+
+.keyword {
+    color: #ff79c6;
+}
+
+.function {
+    color: #50fa7b;
+}
+
+.string {
+    color: #f1fa8c;
+}
+
+.number {
+    color: #bd93f9;
+}
+
+.operator {
+    color: #ff79c6;
+}
+
+.method {
+    color: #50fa7b;
+}
+
+.property {
+    color: #8be9fd;
+    font-style: italic;
+}
+
+.variable {
+    color: #f8f8f2;
+}
+
+/* Add a subtle indicator that this is D3.js code */
+pre::before {
+    content: 'D3.js';
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #44475a;
+    color: #f8f8f2;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 0 4px 0 4px;
+    opacity: 0.8;
+}
+
+/* D3 specific styles */
+.bar {
+    fill: steelblue;
+    transition: fill 0.3s ease;
+}
+
+.bar:hover {
+    fill: #45729e;
+}
+
+.axis-label {
+    font-size: 12px;
+    fill: #666;
+}
+
+.line {
+    fill: none;
+    stroke: steelblue;
+    stroke-width: 2;
+}
+
+.circle {
+    fill: steelblue;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.circle:hover {
+    fill: #45729e;
+}
+
+/* Grid lines */
+.grid line {
+    stroke: #e0e0e0;
+    stroke-opacity: 0.7;
+}
+
+.grid path {
+    stroke-width: 0;
+}
+
+/* SVG text labels */
+svg text {
+    font-size: 12px;
+    fill: #666;
+}
+
+/* Bold code highlight */
+.code-bold {
+    font-weight: 700;
+    color: #013cff;
+}
