@@ -2,7 +2,7 @@
 
 A comprehensive visual guide to D3.js fundamentals with live examples.
 
-🔗 [Live Preview](https://marksantoso.github.io/d3/)
+🔗 [Live Preview](https://marksantoso.github.io/d3.js/)
 
 ## Features
 
